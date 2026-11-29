@@ -1,0 +1,3373 @@
+{
+  "negi": {
+    "name": "白ネギ",
+    "dateLabel": "播種日",
+    "profiles": {
+      "summer_autumn": {
+        "name": "夏まき・秋冬どり",
+        "months": [
+          6,
+          7
+        ],
+        "example": "07-15",
+        "hint": "6〜7月播種 → 8〜9月定植 → 10〜12月収穫を目標にした仮予定。",
+        "note": "利用者指定の短期作型です。播種55日後に定植、130〜160日後に収穫する計画値で、地域・品種に対する栽培実証済みの日程ではありません。7月15日播種なら9月8日定植、11月22日〜12月22日収穫。高温や苗の生育、目標の太さ・軟白長によっては年内収穫に間に合わないため、実際の生育を優先して調整してください。",
+        "tasks": [
+          {
+            "id": "T01",
+            "category": "栽培",
+            "name": "播種",
+            "startOffset": 0,
+            "endOffset": 5,
+            "condition": "単発",
+            "note": "6〜7月播種。短期間で目標の太さ・軟白長を得られるか品種と栽培条件を確認"
+          },
+          {
+            "id": "T02",
+            "category": "栽培",
+            "name": "育苗",
+            "startOffset": 0,
+            "endOffset": 54,
+            "condition": "継続",
+            "note": "約55日の参考期間。高温・乾燥・過湿に注意し、苗の生育で定植を判断"
+          },
+          {
+            "id": "T03",
+            "category": "栽培",
+            "name": "土壌診断・圃場準備",
+            "startOffset": 30,
+            "endOffset": 54,
+            "condition": "期間内実施",
+            "note": "土壌診断・前作・排水を確認"
+          },
+          {
+            "id": "T04",
+            "category": "栽培",
+            "name": "定植",
+            "startOffset": 55,
+            "endOffset": 60,
+            "condition": "単発",
+            "note": "8〜9月定植を想定。高温と乾燥を避け、苗の状態を優先"
+          },
+          {
+            "id": "T05",
+            "category": "栽培",
+            "name": "活着確認・補植",
+            "startOffset": 61,
+            "endOffset": 70,
+            "condition": "期間内実施",
+            "note": "根付き・欠株・水分状態を確認"
+          },
+          {
+            "id": "T06",
+            "category": "除草",
+            "name": "定植後の手取り・浅い中耕",
+            "startOffset": 65,
+            "endOffset": 75,
+            "condition": "必要時",
+            "note": "根を傷めず小さい雑草を処理"
+          },
+          {
+            "id": "T07",
+            "category": "栽培",
+            "name": "追肥・軽い削り込みの判断",
+            "startOffset": 75,
+            "endOffset": 80,
+            "condition": "条件付き",
+            "note": "活着・葉色・気温を確認。細い苗への無理な施肥や土寄せを避ける"
+          },
+          {
+            "id": "T08",
+            "category": "除草",
+            "name": "株間・畝間の除草",
+            "startOffset": 75,
+            "endOffset": 125,
+            "condition": "巡回・必要時",
+            "note": "生育に応じて管理。帯は連続作業を意味しない"
+          },
+          {
+            "id": "T09",
+            "category": "栽培",
+            "name": "高温期の水分・排水管理",
+            "startOffset": 0,
+            "endOffset": 90,
+            "condition": "巡回",
+            "note": "育苗から定植後まで乾燥・過湿に注意"
+          },
+          {
+            "id": "T10",
+            "category": "栽培",
+            "name": "追肥・土寄せの判断",
+            "startOffset": 85,
+            "endOffset": 90,
+            "condition": "条件付き",
+            "note": "株の太さと気温を確認。葉の分岐部を埋めず生育に応じて調整"
+          },
+          {
+            "id": "T11",
+            "category": "除草",
+            "name": "土寄せ前除草",
+            "startOffset": 81,
+            "endOffset": 84,
+            "condition": "必要時",
+            "note": "土寄せ前に雑草を確認"
+          },
+          {
+            "id": "T16",
+            "category": "栽培",
+            "name": "最終土寄せ",
+            "startOffset": 95,
+            "endOffset": 100,
+            "condition": "条件付き",
+            "note": "収穫目標の30〜35日前の仮設定。生育不足の場合は延期し、収穫も見直す"
+          },
+          {
+            "id": "T17",
+            "category": "除草",
+            "name": "最終土寄せ前除草",
+            "startOffset": 91,
+            "endOffset": 94,
+            "condition": "必要時",
+            "note": "雑草がある場合に実施"
+          },
+          {
+            "id": "T18",
+            "category": "防除",
+            "name": "育苗中の病害虫確認",
+            "startOffset": 0,
+            "endOffset": 54,
+            "condition": "巡回",
+            "note": "苗の病斑・食害を確認"
+          },
+          {
+            "id": "T19",
+            "category": "防除",
+            "name": "定植前の防除要否判断",
+            "startOffset": 47,
+            "endOffset": 54,
+            "condition": "必要時",
+            "note": "圃場の履歴と地域の予察を確認"
+          },
+          {
+            "id": "T20",
+            "category": "防除",
+            "name": "定植後の病害虫巡回",
+            "startOffset": 55,
+            "endOffset": 160,
+            "condition": "巡回",
+            "note": "食害・病斑・腐敗を確認"
+          },
+          {
+            "id": "T21",
+            "category": "防除",
+            "name": "病害虫防除の判断・実施",
+            "startOffset": 55,
+            "endOffset": 160,
+            "condition": "必要時",
+            "note": "連続散布の予定ではない。薬剤使用時は登録条件・収穫前日数を守る"
+          },
+          {
+            "id": "T22",
+            "category": "栽培",
+            "name": "試し掘り・軟白確認",
+            "startOffset": 125,
+            "endOffset": 130,
+            "condition": "期間内実施",
+            "note": "目標の太さ・軟白長に達しているか確認し、収穫日を調整"
+          },
+          {
+            "id": "T23",
+            "category": "収穫",
+            "name": "収穫・調製・出荷",
+            "startOffset": 130,
+            "endOffset": 160,
+            "condition": "順次",
+            "note": "10〜12月を目標とした仮予定。太さ・軟白長が足りなければ収穫を延期。後半の区画は土寄せ時期を調整"
+          }
+        ],
+        "milestoneId": "T04",
+        "milestoneLabel": "定植予定",
+        "harvestId": "T23"
+      },
+      "spring": {
+        "name": "春まき・秋冬どり",
+        "months": [
+          3,
+          4,
+          5
+        ],
+        "hint": "3〜5月播種の目安。初夏定植・秋冬収穫。",
+        "note": "春まき：初夏に定植し、夏越し後に生育を進めるモデルです。3月15日播種では6月10日定植・12月25日収穫開始の仮予定になります。",
+        "tasks": [
+          {
+            "id": "T01",
+            "category": "栽培",
+            "name": "播種",
+            "startOffset": 0,
+            "endOffset": 5,
+            "condition": "単発",
+            "note": "育苗方法・品種で変更"
+          },
+          {
+            "id": "T02",
+            "category": "栽培",
+            "name": "育苗",
+            "startOffset": 0,
+            "endOffset": 86,
+            "condition": "継続",
+            "note": "苗の太さ・生育で定植を判断"
+          },
+          {
+            "id": "T03",
+            "category": "栽培",
+            "name": "土壌診断・圃場準備",
+            "startOffset": 61,
+            "endOffset": 86,
+            "condition": "期間内実施",
+            "note": "土壌診断に応じて施肥・排水溝整備"
+          },
+          {
+            "id": "T04",
+            "category": "栽培",
+            "name": "定植",
+            "startOffset": 87,
+            "endOffset": 92,
+            "condition": "単発",
+            "note": "仮の定植日。適度な土壌水分で実施"
+          },
+          {
+            "id": "T05",
+            "category": "栽培",
+            "name": "活着確認・補植",
+            "startOffset": 93,
+            "endOffset": 102,
+            "condition": "期間内実施",
+            "note": "欠株・覆土を確認"
+          },
+          {
+            "id": "T06",
+            "category": "除草",
+            "name": "定植後の手取り・浅い中耕",
+            "startOffset": 97,
+            "endOffset": 107,
+            "condition": "期間内必要時",
+            "note": "小さい雑草のうちに処理。根を傷めない"
+          },
+          {
+            "id": "T07",
+            "category": "栽培",
+            "name": "追肥・軽い削り込みの判断",
+            "startOffset": 102,
+            "endOffset": 107,
+            "condition": "条件付き",
+            "note": "鉛筆程度の太さになってから。細い苗は延期"
+          },
+          {
+            "id": "T08",
+            "category": "除草",
+            "name": "夏期の株間・畝間除草",
+            "startOffset": 108,
+            "endOffset": 169,
+            "condition": "巡回・必要時",
+            "note": "日付は管理期間。草の発生に応じて手取り等"
+          },
+          {
+            "id": "T09",
+            "category": "栽培",
+            "name": "夏期の排水・水分管理",
+            "startOffset": 108,
+            "endOffset": 169,
+            "condition": "継続",
+            "note": "盛夏の過度な追肥・土寄せを避ける"
+          },
+          {
+            "id": "T10",
+            "category": "栽培",
+            "name": "追肥・土寄せ1回目（秋）",
+            "startOffset": 170,
+            "endOffset": 174,
+            "condition": "条件付き",
+            "note": "暑さが落ち着き生育再開後に実施"
+          },
+          {
+            "id": "T11",
+            "category": "除草",
+            "name": "秋の土寄せ前除草1",
+            "startOffset": 166,
+            "endOffset": 169,
+            "condition": "必要時",
+            "note": "雑草がある場合に実施"
+          },
+          {
+            "id": "T12",
+            "category": "栽培",
+            "name": "追肥・土寄せ2回目（秋）",
+            "startOffset": 194,
+            "endOffset": 198,
+            "condition": "条件付き",
+            "note": "生育・肥効を確認。葉を埋めすぎない"
+          },
+          {
+            "id": "T13",
+            "category": "除草",
+            "name": "秋の土寄せ前除草2",
+            "startOffset": 190,
+            "endOffset": 193,
+            "condition": "必要時",
+            "note": "雑草がある場合に実施"
+          },
+          {
+            "id": "T14",
+            "category": "栽培",
+            "name": "土寄せ3回目（秋）",
+            "startOffset": 219,
+            "endOffset": 223,
+            "condition": "条件付き",
+            "note": "生育に合わせて土寄せ量を調整"
+          },
+          {
+            "id": "T15",
+            "category": "除草",
+            "name": "秋の土寄せ前除草3",
+            "startOffset": 215,
+            "endOffset": 218,
+            "condition": "必要時",
+            "note": "雑草がある場合に実施"
+          },
+          {
+            "id": "T16",
+            "category": "栽培",
+            "name": "最終土寄せ",
+            "startOffset": 240,
+            "endOffset": 245,
+            "condition": "条件付き",
+            "note": "収穫開始の30～40日前を目安に、収穫区画ごとに調整"
+          },
+          {
+            "id": "T17",
+            "category": "除草",
+            "name": "最終土寄せ前除草",
+            "startOffset": 236,
+            "endOffset": 239,
+            "condition": "必要時",
+            "note": "雑草がある場合に実施"
+          },
+          {
+            "id": "T18",
+            "category": "防除",
+            "name": "育苗中の病害虫確認",
+            "startOffset": 0,
+            "endOffset": 86,
+            "condition": "巡回",
+            "note": "苗の病斑・害虫を確認。発生予察を参照"
+          },
+          {
+            "id": "T19",
+            "category": "防除",
+            "name": "定植前の防除要否判断",
+            "startOffset": 78,
+            "endOffset": 86,
+            "condition": "必要時",
+            "note": "土壌病害・害虫の履歴を確認。薬剤処理は登録条件に従う"
+          },
+          {
+            "id": "T20",
+            "category": "防除",
+            "name": "定植後の病害虫巡回",
+            "startOffset": 87,
+            "endOffset": 351,
+            "condition": "巡回",
+            "note": "アザミウマ類・食害・病斑・腐敗を確認。週1回を仮の確認目安とし状況で増やす"
+          },
+          {
+            "id": "T21",
+            "category": "防除",
+            "name": "病害虫防除（消毒）の判断・実施",
+            "startOffset": 87,
+            "endOffset": 351,
+            "condition": "発生・予察に応じ必要時",
+            "note": "帯は判断可能期間で連続散布を意味しない。薬剤・散布日は未指定。登録作物・対象・希釈・使用回数・収穫前日数を確認"
+          },
+          {
+            "id": "T22",
+            "category": "栽培",
+            "name": "試し掘り・軟白確認",
+            "startOffset": 275,
+            "endOffset": 280,
+            "condition": "期間内実施",
+            "note": "最終土寄せ後30～40日を目安に確認"
+          },
+          {
+            "id": "T23",
+            "category": "収穫",
+            "name": "収穫・調製・出荷",
+            "startOffset": 285,
+            "endOffset": 351,
+            "condition": "順次",
+            "note": "区画別に収穫。後半収穫区は最終土寄せ時期を別途調整"
+          }
+        ],
+        "example": "03-15",
+        "milestoneId": "T04",
+        "milestoneLabel": "定植予定",
+        "harvestId": "T23"
+      },
+      "summer": {
+        "name": "夏まき・翌春どり",
+        "months": [
+          6,
+          7
+        ],
+        "hint": "6〜7月播種の目安。8〜9月定植・翌3〜4月収穫。",
+        "note": "夏まき：中間地の翌春どりモデルです。7月15日播種では9月8日定植・翌3月中旬以降の収穫を想定。晩抽性品種を選び、越冬・抽だいに合わせて日程を調整してください。",
+        "tasks": [
+          {
+            "id": "T01",
+            "category": "栽培",
+            "name": "播種",
+            "startOffset": 0,
+            "endOffset": 5,
+            "condition": "単発",
+            "note": "夏まき・翌春どりに適する晩抽性品種を選ぶ。高温下での発芽管理に注意"
+          },
+          {
+            "id": "T02",
+            "category": "栽培",
+            "name": "育苗",
+            "startOffset": 0,
+            "endOffset": 54,
+            "condition": "継続",
+            "note": "約55日の育苗を仮設定。苗の太さ・生育で定植を判断"
+          },
+          {
+            "id": "T03",
+            "category": "栽培",
+            "name": "土壌診断・圃場準備",
+            "startOffset": 30,
+            "endOffset": 54,
+            "condition": "期間内実施",
+            "note": "土壌診断に応じて施肥・排水溝整備"
+          },
+          {
+            "id": "T04",
+            "category": "栽培",
+            "name": "定植",
+            "startOffset": 55,
+            "endOffset": 60,
+            "condition": "単発",
+            "note": "夏まきの初期値は播種55日後。適度な土壌水分で実施"
+          },
+          {
+            "id": "T05",
+            "category": "栽培",
+            "name": "活着確認・補植",
+            "startOffset": 61,
+            "endOffset": 70,
+            "condition": "期間内実施",
+            "note": "欠株・覆土・根付き具合を確認"
+          },
+          {
+            "id": "T06",
+            "category": "除草",
+            "name": "定植後の手取り・浅い中耕",
+            "startOffset": 65,
+            "endOffset": 75,
+            "condition": "期間内必要時",
+            "note": "小さい雑草のうちに処理。根を傷めない"
+          },
+          {
+            "id": "T07",
+            "category": "栽培",
+            "name": "追肥・軽い削り込みの判断",
+            "startOffset": 75,
+            "endOffset": 80,
+            "condition": "条件付き",
+            "note": "苗が十分に太ってから。高温時・細い苗は延期"
+          },
+          {
+            "id": "T08",
+            "category": "除草",
+            "name": "秋の株間・畝間除草",
+            "startOffset": 75,
+            "endOffset": 130,
+            "condition": "巡回・必要時",
+            "note": "帯は管理期間。発生に応じて手取り等を実施"
+          },
+          {
+            "id": "T09",
+            "category": "栽培",
+            "name": "夏の育苗・高温対策",
+            "startOffset": 0,
+            "endOffset": 54,
+            "condition": "継続",
+            "note": "育苗床の温度・水分・通風を確認。過湿と乾燥を避ける"
+          },
+          {
+            "id": "T10",
+            "category": "栽培",
+            "name": "追肥・土寄せ1回目",
+            "startOffset": 95,
+            "endOffset": 100,
+            "condition": "条件付き",
+            "note": "生育・気温を確認し、外葉を埋めすぎない"
+          },
+          {
+            "id": "T11",
+            "category": "除草",
+            "name": "土寄せ前除草1",
+            "startOffset": 91,
+            "endOffset": 94,
+            "condition": "必要時",
+            "note": "雑草がある場合に実施"
+          },
+          {
+            "id": "T12",
+            "category": "栽培",
+            "name": "追肥・土寄せ2回目",
+            "startOffset": 120,
+            "endOffset": 125,
+            "condition": "条件付き",
+            "note": "生育・肥効を確認。低温で生育が遅い場合は延期"
+          },
+          {
+            "id": "T13",
+            "category": "除草",
+            "name": "土寄せ前除草2",
+            "startOffset": 116,
+            "endOffset": 119,
+            "condition": "必要時",
+            "note": "雑草がある場合に実施"
+          },
+          {
+            "id": "T14",
+            "category": "栽培",
+            "name": "越冬管理・排水確認",
+            "startOffset": 130,
+            "endOffset": 225,
+            "condition": "継続",
+            "note": "低温期は生育に合わせて追肥・土寄せを調整。凍上・過湿を確認"
+          },
+          {
+            "id": "T15",
+            "category": "除草",
+            "name": "越冬期の除草確認",
+            "startOffset": 130,
+            "endOffset": 225,
+            "condition": "巡回・必要時",
+            "note": "帯は確認期間。発生した雑草を適宜処理"
+          },
+          {
+            "id": "T16",
+            "category": "栽培",
+            "name": "最終土寄せ",
+            "startOffset": 210,
+            "endOffset": 215,
+            "condition": "条件付き",
+            "note": "収穫開始の30〜40日前を目安とする仮予定。生育・気温に応じて調整"
+          },
+          {
+            "id": "T17",
+            "category": "除草",
+            "name": "最終土寄せ前除草",
+            "startOffset": 206,
+            "endOffset": 209,
+            "condition": "必要時",
+            "note": "雑草がある場合に実施"
+          },
+          {
+            "id": "T18",
+            "category": "防除",
+            "name": "育苗中の病害虫確認",
+            "startOffset": 0,
+            "endOffset": 54,
+            "condition": "巡回",
+            "note": "高温期の苗の病斑・害虫を確認。地域の発生予察を参照"
+          },
+          {
+            "id": "T19",
+            "category": "防除",
+            "name": "定植前の防除要否判断",
+            "startOffset": 47,
+            "endOffset": 54,
+            "condition": "必要時",
+            "note": "土壌病害・害虫の履歴を確認。薬剤処理は登録条件に従う"
+          },
+          {
+            "id": "T20",
+            "category": "防除",
+            "name": "定植後の病害虫巡回",
+            "startOffset": 55,
+            "endOffset": 284,
+            "condition": "巡回",
+            "note": "葉の食害・病斑・腐敗を確認。週1回を仮の確認目安とし状況で増やす"
+          },
+          {
+            "id": "T21",
+            "category": "防除",
+            "name": "病害虫防除（消毒）の判断・実施",
+            "startOffset": 55,
+            "endOffset": 284,
+            "condition": "発生・予察に応じ必要時",
+            "note": "帯は判断可能期間で連続散布を意味しない。登録作物・対象・希釈・使用回数・収穫前日数を確認"
+          },
+          {
+            "id": "T22",
+            "category": "栽培",
+            "name": "試し掘り・軟白確認",
+            "startOffset": 240,
+            "endOffset": 245,
+            "condition": "期間内実施",
+            "note": "軟白部の長さ・太さを確認。収穫区画ごとに調整"
+          },
+          {
+            "id": "T23",
+            "category": "収穫",
+            "name": "収穫・調製・出荷",
+            "startOffset": 248,
+            "endOffset": 284,
+            "condition": "順次",
+            "note": "翌春の収穫を想定。抽だいする前に収穫。後半収穫区は土寄せ時期を調整"
+          },
+          {
+            "id": "T24",
+            "category": "栽培",
+            "name": "春の抽だい（ねぎ坊主）確認",
+            "startOffset": 225,
+            "endOffset": 284,
+            "condition": "巡回",
+            "note": "品種・播種期・低温遭遇で抽だい時期が変わる。確認して収穫時期を調整"
+          }
+        ],
+        "example": "07-15",
+        "milestoneId": "T04",
+        "milestoneLabel": "定植予定",
+        "harvestId": "T23"
+      }
+    },
+    "sources": [
+      {
+        "title": "JA鳥取いなば：白ネギ",
+        "url": "https://www.ja-tottoriinaba.jp/service/garden/detail/whitegreenonion"
+      },
+      {
+        "title": "JA埼玉中央：白ネギ",
+        "url": "https://www.ja-sc.or.jp/consult/sironegi-point/"
+      }
+    ]
+  },
+  "onion": {
+    "name": "玉ねぎ",
+    "dateLabel": "播種日",
+    "profiles": {
+      "autumn": {
+        "name": "秋まき・翌初夏どり（中生）",
+        "months": [
+          9
+        ],
+        "example": "09-20",
+        "hint": "9月播種 → 11月定植 → 翌5〜6月収穫の仮予定。",
+        "note": "中生の秋まき玉ねぎを想定。早生・晩生では収穫期と止め肥の時期が異なります。播種期は種袋を優先し、日長に左右されるため日付の単純な移動には限界があります。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "sow",
+            "name": "播種",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "地域と品種に合う播種期を守る。早まき・大苗による抽だいに注意"
+          },
+          {
+            "id": "germinate",
+            "name": "発芽までの水分管理",
+            "startOffset": 0,
+            "endOffset": 10,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "苗床の乾燥と過湿を避ける"
+          },
+          {
+            "id": "nursery",
+            "name": "育苗・間引き",
+            "startOffset": 7,
+            "endOffset": 54,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "苗の太さや葉数を確認し、混み合いを解消する"
+          },
+          {
+            "id": "bed",
+            "name": "本圃の元肥・畝立て",
+            "startOffset": 35,
+            "endOffset": 48,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水を確保。施肥量は土壌診断と品種に合わせる"
+          },
+          {
+            "id": "plant",
+            "name": "定植",
+            "startOffset": 55,
+            "endOffset": 60,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "育苗約55日の仮設定。大苗・極端な小苗を避ける"
+          },
+          {
+            "id": "establish",
+            "name": "活着・欠株確認",
+            "startOffset": 61,
+            "endOffset": 75,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": ""
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 65,
+            "endOffset": 235,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "winter",
+            "name": "越冬中の排水・浮き苗確認",
+            "startOffset": 80,
+            "endOffset": 165,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "霜柱・乾燥・過湿を確認"
+          },
+          {
+            "id": "feed1",
+            "name": "1回目の追肥判断",
+            "startOffset": 105,
+            "endOffset": 115,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "中生の1月上旬を想定。葉色と生育を確認"
+          },
+          {
+            "id": "feed2",
+            "name": "2回目の追肥判断",
+            "startOffset": 135,
+            "endOffset": 145,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "中生の2月上旬を想定"
+          },
+          {
+            "id": "feed3",
+            "name": "止め肥の判断",
+            "startOffset": 165,
+            "endOffset": 175,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "中生の3月上旬を想定。遅肥・過剰施肥を避ける"
+          },
+          {
+            "id": "bulb",
+            "name": "球の肥大・抽だい確認",
+            "startOffset": 185,
+            "endOffset": 240,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "球の肥大と水分状態を確認する"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 260,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "べと病などの病斑や葉の傷みを確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "mature",
+            "name": "倒伏・成熟確認",
+            "startOffset": 230,
+            "endOffset": 250,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "自然に倒伏した株の割合と球の充実を確認"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 240,
+            "endOffset": 260,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "倒伏がそろってから約1週間を目安に、天気と充実を確認して収穫"
+          },
+          {
+            "id": "dry",
+            "name": "乾燥・貯蔵準備",
+            "startOffset": 240,
+            "endOffset": 265,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "収穫した分から乾燥し、雨を避けて通風を確保する"
+          }
+        ],
+        "milestoneId": "plant",
+        "milestoneLabel": "定植予定",
+        "harvestId": "harvest"
+      },
+      "early": {
+        "name": "秋まき・翌春どり（早生）",
+        "months": [
+          9
+        ],
+        "example": "09-15",
+        "hint": "9月中旬播種 → 11月上旬定植 → 翌4〜5月収穫の仮予定。",
+        "note": "早生品種を想定し、極早生とは区別しています。種袋の地域別播種期を優先してください。中生より止め肥を早め、球の肥大と倒伏を確認します。長期貯蔵には向かない品種が多いため早めに利用します。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "sow",
+            "name": "播種",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "早生品種の適期を守り、早まきによる抽だいを避ける"
+          },
+          {
+            "id": "germinate",
+            "name": "発芽までの水分管理",
+            "startOffset": 0,
+            "endOffset": 10,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "苗床の乾燥と過湿を避ける"
+          },
+          {
+            "id": "nursery",
+            "name": "育苗・間引き",
+            "startOffset": 7,
+            "endOffset": 49,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "苗の太さと葉数を確認し、大苗にしすぎない"
+          },
+          {
+            "id": "bed",
+            "name": "本圃の元肥・畝立て",
+            "startOffset": 35,
+            "endOffset": 45,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水を確保し、土壌診断に合わせて準備"
+          },
+          {
+            "id": "plant",
+            "name": "定植",
+            "startOffset": 50,
+            "endOffset": 55,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "育苗約50日の仮設定。苗の状態と品種の指示を優先"
+          },
+          {
+            "id": "establish",
+            "name": "活着・欠株確認",
+            "startOffset": 56,
+            "endOffset": 70,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": ""
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 60,
+            "endOffset": 210,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "winter",
+            "name": "越冬中の排水・浮き苗確認",
+            "startOffset": 75,
+            "endOffset": 150,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "霜柱・過湿・乾燥を確認"
+          },
+          {
+            "id": "feed1",
+            "name": "1回目の追肥判断",
+            "startOffset": 100,
+            "endOffset": 110,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "年末〜1月上旬の仮設定。生育と葉色を見て判断"
+          },
+          {
+            "id": "feed2",
+            "name": "止め肥の判断（早生）",
+            "startOffset": 135,
+            "endOffset": 145,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "2月上旬の仮設定。品種の指示を優先し、遅肥を避ける"
+          },
+          {
+            "id": "bulb",
+            "name": "球の肥大・抽だい確認",
+            "startOffset": 165,
+            "endOffset": 220,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "春の球の肥大を確認"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 235,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "べと病などの病斑や葉の傷みを確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "mature",
+            "name": "倒伏・成熟確認",
+            "startOffset": 205,
+            "endOffset": 225,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "品種の収穫基準と球の充実を確認"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 215,
+            "endOffset": 235,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "倒伏と球の充実、天候を見て収穫する"
+          },
+          {
+            "id": "dry",
+            "name": "乾燥・短期保管",
+            "startOffset": 215,
+            "endOffset": 240,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "収穫した分から乾燥し、通風を確保。長期貯蔵を前提にしない"
+          }
+        ],
+        "milestoneId": "plant",
+        "milestoneLabel": "定植予定",
+        "harvestId": "harvest"
+      }
+    },
+    "sources": [
+      {
+        "title": "タキイ種苗：玉ねぎ",
+        "url": "https://www.takii.co.jp/tsk/manual/tamanegi.html"
+      },
+      {
+        "title": "サカタのタネ：早生玉ねぎの収穫期",
+        "url": "https://corporate.sakataseed.co.jp/news/2025/20250324.html"
+      }
+    ]
+  },
+  "corn": {
+    "name": "トウモロコシ",
+    "dateLabel": "定植日",
+    "profiles": {
+      "spring": {
+        "name": "春〜初夏定植・夏どり",
+        "months": [
+          4,
+          5,
+          6
+        ],
+        "example": "05-10",
+        "hint": "4〜6月定植。育苗約25日の中早生スイートコーン。",
+        "note": "基準日は苗の定植日です。播種・育苗は定植前に表示します。遅霜を避け、本葉3〜4枚程度の若苗を根鉢を崩さず定植します。収穫は定植約65日後の仮設定で、品種と絹糸が出た日を優先して調整してください。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "sow",
+            "name": "播種（育苗用）",
+            "startOffset": -25,
+            "endOffset": -25,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "発芽に必要な温度を確保してポットなどに播種。苗を購入する場合は準備の参考"
+          },
+          {
+            "id": "nursery",
+            "name": "育苗・間引き",
+            "startOffset": -25,
+            "endOffset": -1,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "本葉1〜2枚で1本にし、大苗にしすぎない。苗購入の場合は購入先での育苗期間に相当"
+          },
+          {
+            "id": "bed",
+            "name": "元肥・畝立て・必要時マルチ",
+            "startOffset": -7,
+            "endOffset": -1,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "受粉しやすいよう複数列で配置する"
+          },
+          {
+            "id": "plant",
+            "name": "定植",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "本葉3〜4枚程度で根鉢を崩さず定植。最低気温や遅霜を確認"
+          },
+          {
+            "id": "establish",
+            "name": "活着・欠株確認",
+            "startOffset": 1,
+            "endOffset": 10,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "根付きと水分を確認する"
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 7,
+            "endOffset": 35,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "feed1",
+            "name": "1回目の追肥・土寄せ",
+            "startOffset": 10,
+            "endOffset": 18,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "本葉6〜8枚を目安に判断する"
+          },
+          {
+            "id": "feed2",
+            "name": "2回目の追肥判断",
+            "startOffset": 35,
+            "endOffset": 42,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "雄穂が出るころに生育を確認"
+          },
+          {
+            "id": "pollinate",
+            "name": "雄穂・絹糸・受粉の確認",
+            "startOffset": 40,
+            "endOffset": 50,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "絹糸が出た日を確認し、収穫予定を調整する"
+          },
+          {
+            "id": "water",
+            "name": "受粉期〜肥大期の水分管理",
+            "startOffset": 35,
+            "endOffset": 70,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "乾燥が続くときは土壌水分を確認"
+          },
+          {
+            "id": "bird",
+            "name": "収穫前の鳥獣害対策",
+            "startOffset": 50,
+            "endOffset": 72,
+            "category": "防除",
+            "condition": "必要時",
+            "note": "畑の状況に合うネットなどを検討"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 72,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "アワノメイガ類などの食害を確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "check",
+            "name": "試しむき・粒の成熟確認",
+            "startOffset": 60,
+            "endOffset": 67,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "絹糸抽出後20〜25日程度を目安に粒を確認"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 65,
+            "endOffset": 72,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "適期は短い。粒の充実を見て収穫し、早めに利用する"
+          }
+        ],
+        "milestoneId": "pollinate",
+        "milestoneLabel": "雄穂・絹糸の確認予定",
+        "harvestId": "harvest"
+      },
+      "autumn": {
+        "name": "夏定植・秋どり（抑制栽培）",
+        "months": [
+          8
+        ],
+        "example": "08-15",
+        "hint": "8月定植 → 10月収穫の仮予定。播種・育苗は定植前に表示。",
+        "note": "基準日は定植日です。秋どりに適した品種を選び、高温期の苗の乾燥・徒長を避け、本葉3〜4枚程度の若苗で定植します。育苗20日、定植65日後から収穫する仮設定です。害虫・台風・秋の低温に注意し、絹糸が出た日と粒の成熟で調整してください。高冷地では秋の低温で成熟しない場合があります。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "sow",
+            "name": "播種（育苗用）",
+            "startOffset": -20,
+            "endOffset": -20,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "秋どり向け品種を選び、品種の播種適期を確認。苗購入時は参考"
+          },
+          {
+            "id": "nursery",
+            "name": "育苗・間引き",
+            "startOffset": -20,
+            "endOffset": -1,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "高温期は生育が速い。乾燥と徒長を避け、大苗になる前に定植"
+          },
+          {
+            "id": "bed",
+            "name": "元肥・畝立て・排水対策",
+            "startOffset": -7,
+            "endOffset": -1,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "受粉のため複数列で配置し、大雨時の排水を確保"
+          },
+          {
+            "id": "plant",
+            "name": "定植",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "本葉3〜4枚程度の若苗を根鉢を崩さず植え、高温・乾燥を避ける"
+          },
+          {
+            "id": "establish",
+            "name": "活着・欠株確認",
+            "startOffset": 1,
+            "endOffset": 7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "高温期の水切れに注意"
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 5,
+            "endOffset": 30,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "feed1",
+            "name": "1回目の追肥・土寄せ",
+            "startOffset": 7,
+            "endOffset": 14,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "本葉6〜8枚を目安に判断"
+          },
+          {
+            "id": "feed2",
+            "name": "2回目の追肥判断",
+            "startOffset": 28,
+            "endOffset": 35,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "雄穂の出るころの生育を確認"
+          },
+          {
+            "id": "pollinate",
+            "name": "雄穂・絹糸・受粉の確認",
+            "startOffset": 35,
+            "endOffset": 45,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "絹糸抽出日を記録して収穫予定を見直す"
+          },
+          {
+            "id": "water",
+            "name": "受粉期〜肥大期の水分管理",
+            "startOffset": 28,
+            "endOffset": 75,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "乾燥と大雨による過湿に注意"
+          },
+          {
+            "id": "storm",
+            "name": "台風・倒伏対策の確認",
+            "startOffset": 0,
+            "endOffset": 75,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "予報に応じて排水や支えを確認"
+          },
+          {
+            "id": "bird",
+            "name": "収穫前の鳥獣害対策",
+            "startOffset": 50,
+            "endOffset": 75,
+            "category": "防除",
+            "condition": "必要時",
+            "note": "畑に合うネットなどを検討"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 75,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "アワノメイガ類などの食害を重点的に確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "check",
+            "name": "試しむき・粒の成熟確認",
+            "startOffset": 60,
+            "endOffset": 70,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "秋の低温で成熟が遅れる場合があるため粒を直接確認"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 65,
+            "endOffset": 75,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "粒の充実を優先し、未熟・取り遅れを避ける"
+          }
+        ],
+        "milestoneId": "pollinate",
+        "milestoneLabel": "雄穂・絹糸の確認予定",
+        "harvestId": "harvest"
+      }
+    },
+    "sources": [
+      {
+        "title": "タキイ種苗：スイートコーン",
+        "url": "https://www.takii.co.jp/tsk/manual/corn.html"
+      },
+      {
+        "title": "タキイ種苗：秋どりの抑制栽培",
+        "url": "https://www.takii.co.jp/info/news_190724.html"
+      }
+    ]
+  },
+  "cabbage": {
+    "name": "キャベツ",
+    "dateLabel": "播種日",
+    "profiles": {
+      "spring": {
+        "name": "春まき・初夏どり（保温育苗）",
+        "months": [
+          2,
+          3
+        ],
+        "example": "02-20",
+        "hint": "2〜3月播種。保温して育苗する作型。",
+        "note": "春まき向け早生品種と保温育苗を想定。低温による抽だいや生育不良、高温期の品質低下に注意します。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "sow",
+            "name": "播種",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "作型に合った品種を使用する"
+          },
+          {
+            "id": "nursery",
+            "name": "育苗・水分と温度の管理",
+            "startOffset": 0,
+            "endOffset": 44,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "低温を避ける育苗設備が必要。苗を過度な低温に当てない"
+          },
+          {
+            "id": "net",
+            "name": "防虫ネット・苗の点検",
+            "startOffset": 0,
+            "endOffset": 135,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "被覆の隙間と葉裏の食害を確認"
+          },
+          {
+            "id": "bed",
+            "name": "本圃の元肥・畝立て",
+            "startOffset": 31,
+            "endOffset": 38,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "前作と排水を確認。施肥量は作型と土壌診断に合わせる"
+          },
+          {
+            "id": "plant",
+            "name": "定植",
+            "startOffset": 45,
+            "endOffset": 50,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "苗の葉数と根鉢、天候を確認して実施"
+          },
+          {
+            "id": "establish",
+            "name": "活着・補植確認",
+            "startOffset": 46,
+            "endOffset": 57,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": ""
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 52,
+            "endOffset": 100,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "feed1",
+            "name": "1回目の追肥・軽い土寄せ",
+            "startOffset": 52,
+            "endOffset": 55,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "活着と葉色を確認する"
+          },
+          {
+            "id": "feed2",
+            "name": "2回目の追肥判断",
+            "startOffset": 66,
+            "endOffset": 73,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "外葉の生育や品種に合わせて調整する"
+          },
+          {
+            "id": "water",
+            "name": "生育中の水分・排水確認",
+            "startOffset": 45,
+            "endOffset": 135,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "乾燥と過湿を避ける"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 135,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "アオムシ・コナガなどの食害や病斑を確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "mature",
+            "name": "結球・球の締まり確認",
+            "startOffset": 95,
+            "endOffset": 135,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "球の締まりを確認し、取り遅れの裂球を避ける"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 110,
+            "endOffset": 135,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "球の締まった株から収穫する"
+          }
+        ],
+        "milestoneId": "plant",
+        "milestoneLabel": "定植予定",
+        "harvestId": "harvest"
+      },
+      "summer": {
+        "name": "夏まき・秋冬どり",
+        "months": [
+          7,
+          8
+        ],
+        "example": "08-01",
+        "hint": "7〜8月播種 → 秋〜初冬収穫の仮予定。",
+        "note": "夏まき向け早生〜中早生品種を想定。育苗の高温・乾燥を避け、苗の状態を見て定植します。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "sow",
+            "name": "播種",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "作型に合った品種を使用する"
+          },
+          {
+            "id": "nursery",
+            "name": "育苗・水分と温度の管理",
+            "startOffset": 0,
+            "endOffset": 29,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "温度・水分・通風を確認し、徒長を避ける"
+          },
+          {
+            "id": "net",
+            "name": "防虫ネット・苗の点検",
+            "startOffset": 0,
+            "endOffset": 125,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "被覆の隙間と葉裏の食害を確認"
+          },
+          {
+            "id": "bed",
+            "name": "本圃の元肥・畝立て",
+            "startOffset": 16,
+            "endOffset": 23,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "前作と排水を確認。施肥量は作型と土壌診断に合わせる"
+          },
+          {
+            "id": "plant",
+            "name": "定植",
+            "startOffset": 30,
+            "endOffset": 35,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "苗の葉数と根鉢、天候を確認して実施"
+          },
+          {
+            "id": "establish",
+            "name": "活着・補植確認",
+            "startOffset": 31,
+            "endOffset": 42,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": ""
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 37,
+            "endOffset": 90,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "feed1",
+            "name": "1回目の追肥・軽い土寄せ",
+            "startOffset": 37,
+            "endOffset": 40,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "活着と葉色を確認する"
+          },
+          {
+            "id": "feed2",
+            "name": "2回目の追肥判断",
+            "startOffset": 51,
+            "endOffset": 58,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "外葉の生育や品種に合わせて調整する"
+          },
+          {
+            "id": "water",
+            "name": "生育中の水分・排水確認",
+            "startOffset": 30,
+            "endOffset": 125,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "乾燥と過湿を避ける"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 125,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "アオムシ・コナガなどの食害や病斑を確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "mature",
+            "name": "結球・球の締まり確認",
+            "startOffset": 85,
+            "endOffset": 125,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "球の締まりを確認し、取り遅れの裂球を避ける"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 100,
+            "endOffset": 125,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "球の締まった株から収穫する"
+          }
+        ],
+        "milestoneId": "plant",
+        "milestoneLabel": "定植予定",
+        "harvestId": "harvest"
+      },
+      "autumn": {
+        "name": "秋まき・翌春どり",
+        "months": [
+          9,
+          10
+        ],
+        "example": "10-01",
+        "hint": "9〜10月播種 → 越冬 → 翌春収穫。",
+        "note": "春どり向けの品種を使用。早まき・大苗での越冬による抽だいを避け、追肥は春の生育に合わせます。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "sow",
+            "name": "播種",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "作型に合った品種を使用する"
+          },
+          {
+            "id": "nursery",
+            "name": "育苗・水分と温度の管理",
+            "startOffset": 0,
+            "endOffset": 29,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "温度・水分・通風を確認し、徒長を避ける"
+          },
+          {
+            "id": "net",
+            "name": "防虫ネット・苗の点検",
+            "startOffset": 0,
+            "endOffset": 210,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "被覆の隙間と葉裏の食害を確認"
+          },
+          {
+            "id": "bed",
+            "name": "本圃の元肥・畝立て",
+            "startOffset": 16,
+            "endOffset": 23,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "前作と排水を確認。施肥量は作型と土壌診断に合わせる"
+          },
+          {
+            "id": "plant",
+            "name": "定植",
+            "startOffset": 30,
+            "endOffset": 35,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "苗の葉数と根鉢、天候を確認して実施"
+          },
+          {
+            "id": "establish",
+            "name": "活着・補植確認",
+            "startOffset": 31,
+            "endOffset": 42,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": ""
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 37,
+            "endOffset": 175,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "winter",
+            "name": "越冬中の株・排水確認",
+            "startOffset": 60,
+            "endOffset": 140,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "大苗化と過湿に注意"
+          },
+          {
+            "id": "feed1",
+            "name": "早春の追肥判断",
+            "startOffset": 130,
+            "endOffset": 140,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "春の生育再開を見て実施"
+          },
+          {
+            "id": "feed2",
+            "name": "結球前の追肥判断",
+            "startOffset": 150,
+            "endOffset": 160,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "品種と生育に合わせ、収穫前まで肥料を残しすぎない"
+          },
+          {
+            "id": "water",
+            "name": "生育中の水分・排水確認",
+            "startOffset": 30,
+            "endOffset": 210,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "乾燥と過湿を避ける"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 210,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "アオムシ・コナガなどの食害や病斑を確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "mature",
+            "name": "結球・球の締まり確認",
+            "startOffset": 170,
+            "endOffset": 210,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "球の締まりを確認し、取り遅れの裂球を避ける"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 185,
+            "endOffset": 210,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "球の締まった株から収穫する"
+          }
+        ],
+        "milestoneId": "plant",
+        "milestoneLabel": "定植予定",
+        "harvestId": "harvest"
+      }
+    },
+    "sources": [
+      {
+        "title": "タキイ種苗：キャベツ",
+        "url": "https://www.takii.co.jp/tsk/manual/kyabetsu.html"
+      },
+      {
+        "title": "タキイ種苗：キャベツの作型",
+        "url": "https://www.takii.co.jp/tsk/kateisaien/cabbage.html"
+      }
+    ]
+  },
+  "broccoli": {
+    "name": "ブロッコリー",
+    "dateLabel": "播種日",
+    "profiles": {
+      "spring": {
+        "name": "春まき・初夏どり（保温育苗）",
+        "months": [
+          2,
+          3
+        ],
+        "example": "02-20",
+        "hint": "2〜3月播種。保温して育苗する作型。",
+        "note": "春まき向け早生品種と保温育苗を想定。低温による抽だいや生育不良、高温期の品質低下に注意します。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "sow",
+            "name": "播種",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "作型に合った品種を使用する"
+          },
+          {
+            "id": "nursery",
+            "name": "育苗・水分と温度の管理",
+            "startOffset": 0,
+            "endOffset": 44,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "低温を避ける育苗設備が必要。苗を過度な低温に当てない"
+          },
+          {
+            "id": "net",
+            "name": "防虫ネット・苗の点検",
+            "startOffset": 0,
+            "endOffset": 130,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "被覆の隙間と葉裏の食害を確認"
+          },
+          {
+            "id": "bed",
+            "name": "本圃の元肥・畝立て",
+            "startOffset": 31,
+            "endOffset": 38,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "前作と排水を確認。施肥量は作型と土壌診断に合わせる"
+          },
+          {
+            "id": "plant",
+            "name": "定植",
+            "startOffset": 45,
+            "endOffset": 50,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "苗の葉数と根鉢、天候を確認して実施"
+          },
+          {
+            "id": "establish",
+            "name": "活着・補植確認",
+            "startOffset": 46,
+            "endOffset": 57,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": ""
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 52,
+            "endOffset": 100,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "feed1",
+            "name": "1回目の追肥・軽い土寄せ",
+            "startOffset": 52,
+            "endOffset": 55,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "活着と葉色を確認する"
+          },
+          {
+            "id": "feed2",
+            "name": "2回目の追肥判断",
+            "startOffset": 66,
+            "endOffset": 73,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "外葉の生育や品種に合わせて調整する"
+          },
+          {
+            "id": "water",
+            "name": "生育中の水分・排水確認",
+            "startOffset": 45,
+            "endOffset": 130,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "乾燥と過湿を避ける"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 130,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "アオムシ・コナガなどの食害や病斑を確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "mature",
+            "name": "花蕾の大きさ・締まり確認",
+            "startOffset": 95,
+            "endOffset": 130,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "花蕾が緩む前に収穫する。側枝収穫はこの予定に含めない"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 110,
+            "endOffset": 130,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "頂花蕾を収穫。品種と花蕾の状態を優先する"
+          }
+        ],
+        "milestoneId": "plant",
+        "milestoneLabel": "定植予定",
+        "harvestId": "harvest"
+      },
+      "summer": {
+        "name": "夏まき・秋冬どり",
+        "months": [
+          7,
+          8
+        ],
+        "example": "08-01",
+        "hint": "7〜8月播種 → 秋〜初冬収穫の仮予定。",
+        "note": "夏まき向け早生〜中早生品種を想定。育苗の高温・乾燥を避け、苗の状態を見て定植します。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "sow",
+            "name": "播種",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "作型に合った品種を使用する"
+          },
+          {
+            "id": "nursery",
+            "name": "育苗・水分と温度の管理",
+            "startOffset": 0,
+            "endOffset": 29,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "温度・水分・通風を確認し、徒長を避ける"
+          },
+          {
+            "id": "net",
+            "name": "防虫ネット・苗の点検",
+            "startOffset": 0,
+            "endOffset": 120,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "被覆の隙間と葉裏の食害を確認"
+          },
+          {
+            "id": "bed",
+            "name": "本圃の元肥・畝立て",
+            "startOffset": 16,
+            "endOffset": 23,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "前作と排水を確認。施肥量は作型と土壌診断に合わせる"
+          },
+          {
+            "id": "plant",
+            "name": "定植",
+            "startOffset": 30,
+            "endOffset": 35,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "苗の葉数と根鉢、天候を確認して実施"
+          },
+          {
+            "id": "establish",
+            "name": "活着・補植確認",
+            "startOffset": 31,
+            "endOffset": 42,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": ""
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 37,
+            "endOffset": 90,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "feed1",
+            "name": "1回目の追肥・軽い土寄せ",
+            "startOffset": 37,
+            "endOffset": 40,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "活着と葉色を確認する"
+          },
+          {
+            "id": "feed2",
+            "name": "2回目の追肥判断",
+            "startOffset": 51,
+            "endOffset": 58,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "外葉の生育や品種に合わせて調整する"
+          },
+          {
+            "id": "water",
+            "name": "生育中の水分・排水確認",
+            "startOffset": 30,
+            "endOffset": 120,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "乾燥と過湿を避ける"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 120,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "アオムシ・コナガなどの食害や病斑を確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "mature",
+            "name": "花蕾の大きさ・締まり確認",
+            "startOffset": 85,
+            "endOffset": 120,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "花蕾が緩む前に収穫する。側枝収穫はこの予定に含めない"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 100,
+            "endOffset": 120,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "頂花蕾を収穫。品種と花蕾の状態を優先する"
+          }
+        ],
+        "milestoneId": "plant",
+        "milestoneLabel": "定植予定",
+        "harvestId": "harvest"
+      }
+    },
+    "sources": [
+      {
+        "title": "タキイ種苗：ブロッコリー",
+        "url": "https://www.takii.co.jp/tsk/kateisaien/broccoli.html"
+      }
+    ]
+  },
+  "carrot": {
+    "name": "人参",
+    "dateLabel": "播種日",
+    "profiles": {
+      "spring": {
+        "name": "春まき・初夏どり",
+        "months": [
+          3,
+          4
+        ],
+        "example": "03-15",
+        "hint": "3〜4月に直播。春まきに合う品種を使用。",
+        "note": "人参は直播を想定し、定植作業は設けません。発芽・葉数・根の太りを見て日程を調整します。春まきは抽だいしにくい品種を選んでください。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "bed",
+            "name": "砕土・播種床づくり",
+            "startOffset": -7,
+            "endOffset": -1,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "石や大きな土塊を取り除き、均一な播種床にする"
+          },
+          {
+            "id": "sow",
+            "name": "播種",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "品種の播種適期を確認する"
+          },
+          {
+            "id": "germinate",
+            "name": "発芽までの水分管理",
+            "startOffset": 0,
+            "endOffset": 14,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "種の周囲を乾かさず、過湿にも注意"
+          },
+          {
+            "id": "thin1",
+            "name": "1回目の間引き",
+            "startOffset": 20,
+            "endOffset": 27,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "本葉2〜3枚を目安に混み合いを解消"
+          },
+          {
+            "id": "thin2",
+            "name": "最終間引き",
+            "startOffset": 35,
+            "endOffset": 45,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "本葉5〜6枚を目安に品種に合う株間へ"
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 10,
+            "endOffset": 55,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "feed",
+            "name": "追肥の要否・軽い土寄せ",
+            "startOffset": 40,
+            "endOffset": 50,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "最終間引き後に判断。生育後半の不要な追肥を避ける"
+          },
+          {
+            "id": "water",
+            "name": "排水・水分確認",
+            "startOffset": 15,
+            "endOffset": 130,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "乾湿差と過湿による根割れに注意"
+          },
+          {
+            "id": "hill",
+            "name": "根の肩の露出確認・土寄せ",
+            "startOffset": 70,
+            "endOffset": 130,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "根の肩に光が当たらないようにする"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 130,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "葉の食害や病斑を確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "check",
+            "name": "試し掘り・太り確認",
+            "startOffset": 90,
+            "endOffset": 105,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "根径と長さを見て収穫予定を調整する"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 100,
+            "endOffset": 130,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "十分太った根から収穫。取り遅れを避ける"
+          }
+        ],
+        "milestoneId": "thin2",
+        "milestoneLabel": "最終間引き予定",
+        "harvestId": "harvest"
+      },
+      "summer": {
+        "name": "夏まき・秋冬どり",
+        "months": [
+          7,
+          8
+        ],
+        "example": "07-25",
+        "hint": "7〜8月に直播。発芽までの乾燥対策を重視。",
+        "note": "人参は直播を想定し、定植作業は設けません。発芽・葉数・根の太りを見て日程を調整します。春まきは抽だいしにくい品種を選んでください。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "bed",
+            "name": "砕土・播種床づくり",
+            "startOffset": -7,
+            "endOffset": -1,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "石や大きな土塊を取り除き、均一な播種床にする"
+          },
+          {
+            "id": "sow",
+            "name": "播種",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "品種の播種適期を確認する"
+          },
+          {
+            "id": "germinate",
+            "name": "発芽までの水分管理",
+            "startOffset": 0,
+            "endOffset": 14,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "種の周囲を乾かさず、過湿にも注意"
+          },
+          {
+            "id": "thin1",
+            "name": "1回目の間引き",
+            "startOffset": 20,
+            "endOffset": 27,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "本葉2〜3枚を目安に混み合いを解消"
+          },
+          {
+            "id": "thin2",
+            "name": "最終間引き",
+            "startOffset": 35,
+            "endOffset": 45,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "本葉5〜6枚を目安に品種に合う株間へ"
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 10,
+            "endOffset": 55,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "feed",
+            "name": "追肥の要否・軽い土寄せ",
+            "startOffset": 40,
+            "endOffset": 50,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "最終間引き後に判断。生育後半の不要な追肥を避ける"
+          },
+          {
+            "id": "water",
+            "name": "排水・水分確認",
+            "startOffset": 15,
+            "endOffset": 140,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "乾湿差と過湿による根割れに注意"
+          },
+          {
+            "id": "hill",
+            "name": "根の肩の露出確認・土寄せ",
+            "startOffset": 70,
+            "endOffset": 140,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "根の肩に光が当たらないようにする"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 140,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "葉の食害や病斑を確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "check",
+            "name": "試し掘り・太り確認",
+            "startOffset": 100,
+            "endOffset": 115,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "根径と長さを見て収穫予定を調整する"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 110,
+            "endOffset": 140,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "十分太った根から収穫。取り遅れを避ける"
+          }
+        ],
+        "milestoneId": "thin2",
+        "milestoneLabel": "最終間引き予定",
+        "harvestId": "harvest"
+      }
+    },
+    "sources": [
+      {
+        "title": "タキイ種苗：人参",
+        "url": "https://www.takii.co.jp/tsk/manual/ninjin.html"
+      },
+      {
+        "title": "JAふじ伊豆：人参（PDF）",
+        "url": "https://www.ja-fujiizu.or.jp/images/2148.pdf"
+      }
+    ]
+  },
+  "eggplant": {
+    "name": "ナス",
+    "dateLabel": "定植日",
+    "profiles": {
+      "spring": {
+        "name": "春定植・夏秋どり（露地）",
+        "months": [
+          5
+        ],
+        "example": "05-10",
+        "hint": "5月定植 → 初夏から秋まで順次収穫。購入苗を想定。",
+        "note": "基準日は定植日です。購入苗を想定し播種・育苗は含めません。遅霜がなく地温が上がってから定植し、低温・高温・草勢に応じて調整します。収穫終了日は仮設定で、秋の気温と株の状態を優先します。一番果は若どりし、株の負担を抑えます。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "seedling",
+            "name": "苗の準備・状態確認",
+            "startOffset": -14,
+            "endOffset": -1,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "健全な苗を準備し、老化苗や根詰まりを避ける"
+          },
+          {
+            "id": "bed",
+            "name": "元肥・畝立て・マルチ",
+            "startOffset": -14,
+            "endOffset": -1,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水と土壌診断を確認。連作による障害に注意"
+          },
+          {
+            "id": "plant",
+            "name": "定植",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "苗に十分吸水させ、根鉢を崩さず植える。低温時の無理な定植を避ける"
+          },
+          {
+            "id": "support",
+            "name": "支柱設置・仮誘引",
+            "startOffset": 0,
+            "endOffset": 3,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "風による倒伏や茎の傷みを防ぐ"
+          },
+          {
+            "id": "establish",
+            "name": "活着・水分確認",
+            "startOffset": 1,
+            "endOffset": 10,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "根付きと土壌の乾き具合を確認"
+          },
+          {
+            "id": "train",
+            "name": "整枝・誘引の見直し",
+            "startOffset": 14,
+            "endOffset": 150,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "品種や仕立て方に合わせ、枝の混み合いと誘引の食い込みを確認"
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 7,
+            "endOffset": 150,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "feed",
+            "name": "追肥の判断・草勢確認",
+            "startOffset": 21,
+            "endOffset": 150,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "葉色・着果負担・元肥の効きを見て必要時に施す。帯は連続施肥を意味しない"
+          },
+          {
+            "id": "water",
+            "name": "水分・排水管理",
+            "startOffset": 0,
+            "endOffset": 150,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "乾燥と過湿を避ける。高温期は敷きわらなどで土壌水分を保つ"
+          },
+          {
+            "id": "fruit",
+            "name": "開花・着果・果実の確認",
+            "startOffset": 7,
+            "endOffset": 150,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "一番果は若どりし、草勢を確認"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 150,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "アブラムシ・アザミウマ類・ハダニなどの食害や病斑を確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 35,
+            "endOffset": 150,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "品種に合う大きさでこまめに収穫し、取り遅れを避ける"
+          },
+          {
+            "id": "finish",
+            "name": "栽培終了・残渣整理",
+            "startOffset": 150,
+            "endOffset": 157,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "気温・株の状態で終了時期を判断し、病害のあった残渣を適切に処理"
+          }
+        ],
+        "milestoneId": "plant",
+        "milestoneLabel": "定植予定",
+        "harvestId": "harvest"
+      }
+    },
+    "sources": [
+      {
+        "title": "タキイ種苗：ナス",
+        "url": "https://www.takii.co.jp/tsk/manual/nasu.html"
+      }
+    ]
+  },
+  "pepper": {
+    "name": "ピーマン",
+    "dateLabel": "定植日",
+    "profiles": {
+      "spring": {
+        "name": "春定植・夏秋どり（露地）",
+        "months": [
+          5
+        ],
+        "example": "05-10",
+        "hint": "5月定植 → 初夏から秋まで順次収穫。購入苗を想定。",
+        "note": "基準日は定植日です。購入苗を想定し播種・育苗は含めません。遅霜がなく地温が上がってから定植し、低温・高温・草勢に応じて調整します。収穫終了日は仮設定で、秋の気温と株の状態を優先します。緑色の未熟果を収穫するピーマンを想定し、完熟パプリカとは収穫時期が異なります。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "seedling",
+            "name": "苗の準備・状態確認",
+            "startOffset": -14,
+            "endOffset": -1,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "健全な苗を準備し、老化苗や根詰まりを避ける"
+          },
+          {
+            "id": "bed",
+            "name": "元肥・畝立て・マルチ",
+            "startOffset": -14,
+            "endOffset": -1,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水と土壌診断を確認。連作による障害に注意"
+          },
+          {
+            "id": "plant",
+            "name": "定植",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "苗に十分吸水させ、根鉢を崩さず植える。低温時の無理な定植を避ける"
+          },
+          {
+            "id": "support",
+            "name": "支柱設置・仮誘引",
+            "startOffset": 0,
+            "endOffset": 3,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "風による倒伏や茎の傷みを防ぐ"
+          },
+          {
+            "id": "establish",
+            "name": "活着・水分確認",
+            "startOffset": 1,
+            "endOffset": 10,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "根付きと土壌の乾き具合を確認"
+          },
+          {
+            "id": "train",
+            "name": "整枝・誘引の見直し",
+            "startOffset": 14,
+            "endOffset": 150,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "品種や仕立て方に合わせ、枝の混み合いと誘引の食い込みを確認"
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 7,
+            "endOffset": 150,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "feed",
+            "name": "追肥の判断・草勢確認",
+            "startOffset": 21,
+            "endOffset": 150,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "葉色・着果負担・元肥の効きを見て必要時に施す。帯は連続施肥を意味しない"
+          },
+          {
+            "id": "water",
+            "name": "水分・排水管理",
+            "startOffset": 0,
+            "endOffset": 150,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "乾燥と過湿を避ける。高温期は敷きわらなどで土壌水分を保つ"
+          },
+          {
+            "id": "fruit",
+            "name": "開花・着果・果実の確認",
+            "startOffset": 7,
+            "endOffset": 150,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "着果負担が大きい場合は早めの収穫を検討"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 150,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "アブラムシ・アザミウマ類・ハダニなどの食害や病斑を確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 30,
+            "endOffset": 150,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "品種に合う大きさでこまめに収穫し、取り遅れを避ける"
+          },
+          {
+            "id": "finish",
+            "name": "栽培終了・残渣整理",
+            "startOffset": 150,
+            "endOffset": 157,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "気温・株の状態で終了時期を判断し、病害のあった残渣を適切に処理"
+          }
+        ],
+        "milestoneId": "plant",
+        "milestoneLabel": "定植予定",
+        "harvestId": "harvest"
+      }
+    },
+    "sources": [
+      {
+        "title": "タキイ種苗：ピーマン",
+        "url": "https://www.takii.co.jp/umauma/manual/piman/index.html"
+      }
+    ]
+  },
+  "hakusai": {
+    "name": "白菜",
+    "dateLabel": "播種日",
+    "profiles": {
+      "autumn": {
+        "name": "夏〜初秋まき・秋冬どり",
+        "months": [
+          8,
+          9
+        ],
+        "example": "08-25",
+        "hint": "8月下旬〜9月上旬播種 → 9月定植 → 秋冬収穫の仮予定。",
+        "note": "中早生の秋冬どり品種を想定。種袋の地域別適期を優先し、遅まきによる不結球に注意してください。日数は仮設定で、品種の熟期・外葉の生育・結球を見て収穫日を調整します。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "sow",
+            "name": "播種",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "秋冬どり向け品種を選び、適期を守る"
+          },
+          {
+            "id": "nursery",
+            "name": "育苗・水分と温度の管理",
+            "startOffset": 0,
+            "endOffset": 24,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "高温・乾燥・徒長を避け、若苗を育てる"
+          },
+          {
+            "id": "bed",
+            "name": "本圃の元肥・畝立て",
+            "startOffset": 10,
+            "endOffset": 20,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・土壌診断・連作履歴を確認"
+          },
+          {
+            "id": "plant",
+            "name": "定植",
+            "startOffset": 25,
+            "endOffset": 28,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "本葉4〜5枚程度を目安に苗の生育と天候を見て判断"
+          },
+          {
+            "id": "establish",
+            "name": "活着・欠株確認",
+            "startOffset": 26,
+            "endOffset": 35,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": ""
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 30,
+            "endOffset": 60,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "feed1",
+            "name": "1回目の追肥判断",
+            "startOffset": 35,
+            "endOffset": 40,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "活着と外葉の生育を確認"
+          },
+          {
+            "id": "feed2",
+            "name": "結球前の追肥判断",
+            "startOffset": 50,
+            "endOffset": 55,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "品種・元肥・葉色に合わせ、過剰施肥を避ける"
+          },
+          {
+            "id": "water",
+            "name": "水分・排水確認",
+            "startOffset": 25,
+            "endOffset": 100,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "乾燥と過湿を避ける"
+          },
+          {
+            "id": "net",
+            "name": "防虫ネット・被覆の点検",
+            "startOffset": 0,
+            "endOffset": 75,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "育苗期から被覆の隙間と食害を確認"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 100,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "アオムシ・コナガ類などの食害や軟腐症状を確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "mature",
+            "name": "結球・球の締まり確認",
+            "startOffset": 65,
+            "endOffset": 100,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "結球の進みと球の締まりを確認"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 80,
+            "endOffset": 100,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "球が締まった株から収穫。凍害・腐敗・取り遅れを避ける"
+          }
+        ],
+        "milestoneId": "plant",
+        "milestoneLabel": "定植予定",
+        "harvestId": "harvest"
+      }
+    },
+    "sources": [
+      {
+        "title": "タキイ種苗：白菜",
+        "url": "https://www.takii.co.jp/tsk/manual/hakusai.html"
+      }
+    ]
+  },
+  "daikon": {
+    "name": "大根",
+    "dateLabel": "播種日",
+    "profiles": {
+      "spring": {
+        "name": "春まき・初夏どり",
+        "months": [
+          3,
+          4
+        ],
+        "example": "03-20",
+        "hint": "3〜4月に直播。春まき向けの抽だいしにくい品種を使用。",
+        "note": "大根は直播で育て、定植は行いません。日程は計画用の仮設定です。品種・根の太り・天候に合わせて調整します。低温による抽だいに注意し、必要に応じてマルチ・トンネルで保温します。日中の高温時は換気してください。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "bed",
+            "name": "深耕・砕土・播種床づくり",
+            "startOffset": -14,
+            "endOffset": -1,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "石・土塊を除き、排水を確保。未熟な有機物や肥料の塊による又根を避ける"
+          },
+          {
+            "id": "sow",
+            "name": "播種（直播）",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "作型に適した品種を使用し、種袋の株間・播種適期を確認"
+          },
+          {
+            "id": "germinate",
+            "name": "発芽までの水分管理",
+            "startOffset": 0,
+            "endOffset": 7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "乾燥・過湿を避ける"
+          },
+          {
+            "id": "thin1",
+            "name": "1回目の間引き",
+            "startOffset": 7,
+            "endOffset": 14,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "子葉〜本葉初期に混み合いを解消"
+          },
+          {
+            "id": "thin2",
+            "name": "最終間引き",
+            "startOffset": 20,
+            "endOffset": 28,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "本葉5〜6枚を目安に1か所1本にする"
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 10,
+            "endOffset": 40,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "feed",
+            "name": "追肥の要否・軽い土寄せ",
+            "startOffset": 21,
+            "endOffset": 35,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "品種・元肥の量・葉色に応じて判断。追肥不要の栽培では省略する"
+          },
+          {
+            "id": "water",
+            "name": "水分・排水と根の肥大確認",
+            "startOffset": 7,
+            "endOffset": 90,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "過湿と急な乾湿差を避け、根の太りを確認"
+          },
+          {
+            "id": "net",
+            "name": "防虫ネット・被覆の点検",
+            "startOffset": 0,
+            "endOffset": 40,
+            "category": "防除",
+            "condition": "必要時",
+            "note": "播種後から被覆の隙間や食害を確認"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 90,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "キスジノミハムシ・アオムシ類などの食害や病斑を確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "check",
+            "name": "試し抜き・根の太り確認",
+            "startOffset": 60,
+            "endOffset": 75,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "品種の大きさと根の充実を確認し収穫日を見直す"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 70,
+            "endOffset": 90,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "十分太った根から収穫。ス入り・裂根・抽だいを避ける"
+          }
+        ],
+        "milestoneId": "thin2",
+        "milestoneLabel": "最終間引き予定",
+        "harvestId": "harvest"
+      },
+      "autumn": {
+        "name": "秋まき・秋冬どり",
+        "months": [
+          9,
+          10
+        ],
+        "example": "09-15",
+        "hint": "9〜10月に直播。品種ごとの適期を優先。",
+        "note": "大根は直播で育て、定植は行いません。日程は計画用の仮設定です。品種・根の太り・天候に合わせて調整します。遅まきでは肥大が遅れます。霜害と取り遅れによるス入りに注意。",
+        "tasks": [
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "bed",
+            "name": "深耕・砕土・播種床づくり",
+            "startOffset": -14,
+            "endOffset": -1,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "石・土塊を除き、排水を確保。未熟な有機物や肥料の塊による又根を避ける"
+          },
+          {
+            "id": "sow",
+            "name": "播種（直播）",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "作型に適した品種を使用し、種袋の株間・播種適期を確認"
+          },
+          {
+            "id": "germinate",
+            "name": "発芽までの水分管理",
+            "startOffset": 0,
+            "endOffset": 7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "乾燥・過湿を避ける"
+          },
+          {
+            "id": "thin1",
+            "name": "1回目の間引き",
+            "startOffset": 7,
+            "endOffset": 14,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "子葉〜本葉初期に混み合いを解消"
+          },
+          {
+            "id": "thin2",
+            "name": "最終間引き",
+            "startOffset": 20,
+            "endOffset": 28,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "本葉5〜6枚を目安に1か所1本にする"
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 10,
+            "endOffset": 40,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "feed",
+            "name": "追肥の要否・軽い土寄せ",
+            "startOffset": 21,
+            "endOffset": 35,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "品種・元肥の量・葉色に応じて判断。追肥不要の栽培では省略する"
+          },
+          {
+            "id": "water",
+            "name": "水分・排水と根の肥大確認",
+            "startOffset": 7,
+            "endOffset": 85,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "過湿と急な乾湿差を避け、根の太りを確認"
+          },
+          {
+            "id": "net",
+            "name": "防虫ネット・被覆の点検",
+            "startOffset": 0,
+            "endOffset": 40,
+            "category": "防除",
+            "condition": "必要時",
+            "note": "播種後から被覆の隙間や食害を確認"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 85,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "キスジノミハムシ・アオムシ類などの食害や病斑を確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "check",
+            "name": "試し抜き・根の太り確認",
+            "startOffset": 55,
+            "endOffset": 70,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "品種の大きさと根の充実を確認し収穫日を見直す"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 65,
+            "endOffset": 85,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "十分太った根から収穫。ス入り・裂根・抽だいを避ける"
+          }
+        ],
+        "milestoneId": "thin2",
+        "milestoneLabel": "最終間引き予定",
+        "harvestId": "harvest"
+      }
+    },
+    "sources": [
+      {
+        "title": "タキイ種苗：大根",
+        "url": "https://www.takii.co.jp/tsk/manual/daikon.html"
+      }
+    ]
+  },
+  "potato": {
+    "name": "ジャガイモ",
+    "dateLabel": "植付日",
+    "profiles": {
+      "spring": {
+        "name": "春植え・初夏どり",
+        "months": [
+          2,
+          3
+        ],
+        "example": "03-10",
+        "hint": "2月下旬〜3月植付の目安。遅霜と地温を確認。",
+        "note": "基準日は種いもの植付日です。種いも準備などは基準日より前に表示します。秋作は高温による腐敗と収穫前の霜に注意し、地域に合わせて調整してください。",
+        "tasks": [
+          {
+            "id": "seed",
+            "name": "種いもの準備・芽の確認",
+            "startOffset": -28,
+            "endOffset": -3,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "健全な種いもを準備し、芽と状態を確認"
+          },
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "bed",
+            "name": "元肥・畝立て",
+            "startOffset": -7,
+            "endOffset": -1,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "石灰の過用を避け、種いもに肥料を直接触れさせない"
+          },
+          {
+            "id": "plant",
+            "name": "種いもの植付",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "地温と霜の見込みを確認する"
+          },
+          {
+            "id": "emerge",
+            "name": "出芽・欠株確認",
+            "startOffset": 14,
+            "endOffset": 30,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "霜や腐敗による傷みを確認"
+          },
+          {
+            "id": "thin",
+            "name": "芽かき",
+            "startOffset": 25,
+            "endOffset": 35,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "生育の良い芽を2〜3本程度残す目安"
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 20,
+            "endOffset": 60,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "hill1",
+            "name": "1回目の土寄せ・追肥判断",
+            "startOffset": 30,
+            "endOffset": 40,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "芽かき後、生育と肥効を確認"
+          },
+          {
+            "id": "hill2",
+            "name": "2回目の土寄せ",
+            "startOffset": 45,
+            "endOffset": 55,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "いもが露出しないようにする"
+          },
+          {
+            "id": "water",
+            "name": "排水・株の生育確認",
+            "startOffset": 30,
+            "endOffset": 120,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "過湿を避け、株の状態を確認"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 120,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "葉の病斑や食害を確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "check",
+            "name": "茎葉の黄変・試し掘り",
+            "startOffset": 90,
+            "endOffset": 105,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "茎葉の状態といもの太りを確認"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 100,
+            "endOffset": 120,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "晴れて土が乾いた日を選ぶ。霜や長雨の前後は調整"
+          },
+          {
+            "id": "store",
+            "name": "選別・遮光して保管",
+            "startOffset": 100,
+            "endOffset": 125,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "収穫した分から傷んだいもを除き、光を避けて保管"
+          }
+        ],
+        "milestoneId": "thin",
+        "milestoneLabel": "芽かき予定",
+        "harvestId": "harvest"
+      },
+      "autumn": {
+        "name": "秋植え・初冬どり",
+        "months": [
+          8,
+          9
+        ],
+        "example": "09-05",
+        "hint": "8月下旬〜9月上旬に植付。秋作向け種いもを使用。",
+        "note": "基準日は種いもの植付日です。種いも準備などは基準日より前に表示します。秋作は高温による腐敗と収穫前の霜に注意し、地域に合わせて調整してください。",
+        "tasks": [
+          {
+            "id": "seed",
+            "name": "種いもの準備・芽の確認",
+            "startOffset": -28,
+            "endOffset": -3,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "秋作に合う健全な小いもを準備し、丸ごと植える"
+          },
+          {
+            "id": "soil",
+            "name": "土壌診断・圃場準備",
+            "startOffset": -21,
+            "endOffset": -7,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "排水・前作・土壌診断を確認し、元肥や畝を準備する"
+          },
+          {
+            "id": "bed",
+            "name": "元肥・畝立て",
+            "startOffset": -7,
+            "endOffset": -1,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "石灰の過用を避け、種いもに肥料を直接触れさせない"
+          },
+          {
+            "id": "plant",
+            "name": "種いもの植付",
+            "startOffset": 0,
+            "endOffset": 0,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "地温と霜の見込みを確認する"
+          },
+          {
+            "id": "emerge",
+            "name": "出芽・欠株確認",
+            "startOffset": 14,
+            "endOffset": 30,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "霜や腐敗による傷みを確認"
+          },
+          {
+            "id": "thin",
+            "name": "芽かき",
+            "startOffset": 25,
+            "endOffset": 35,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "生育の良い芽を2〜3本程度残す目安"
+          },
+          {
+            "id": "weed",
+            "name": "株間・畝間の除草",
+            "startOffset": 20,
+            "endOffset": 60,
+            "category": "除草",
+            "condition": "巡回・必要時",
+            "note": "小さい雑草のうちに処理し、作物の根を傷めない"
+          },
+          {
+            "id": "hill1",
+            "name": "1回目の土寄せ・追肥判断",
+            "startOffset": 30,
+            "endOffset": 40,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "芽かき後、生育と肥効を確認"
+          },
+          {
+            "id": "hill2",
+            "name": "2回目の土寄せ",
+            "startOffset": 45,
+            "endOffset": 55,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "いもが露出しないようにする"
+          },
+          {
+            "id": "water",
+            "name": "排水・株の生育確認",
+            "startOffset": 30,
+            "endOffset": 110,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "過湿を避け、株の状態を確認"
+          },
+          {
+            "id": "watch",
+            "name": "病害虫の確認・防除の判断",
+            "startOffset": 0,
+            "endOffset": 110,
+            "category": "防除",
+            "condition": "巡回・必要時",
+            "note": "葉の病斑や食害を確認。発生状況と地域の予察を確認。薬剤を使う場合は登録条件を守る。連続散布の予定ではない"
+          },
+          {
+            "id": "check",
+            "name": "茎葉の黄変・試し掘り",
+            "startOffset": 80,
+            "endOffset": 95,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "茎葉の状態といもの太りを確認"
+          },
+          {
+            "id": "harvest",
+            "name": "収穫・調製",
+            "startOffset": 90,
+            "endOffset": 110,
+            "category": "収穫",
+            "condition": "適期を確認して順次",
+            "note": "晴れて土が乾いた日を選ぶ。霜や長雨の前後は調整"
+          },
+          {
+            "id": "store",
+            "name": "選別・遮光して保管",
+            "startOffset": 90,
+            "endOffset": 115,
+            "category": "栽培",
+            "condition": "生育を見て実施",
+            "note": "収穫した分から傷んだいもを除き、光を避けて保管"
+          }
+        ],
+        "milestoneId": "thin",
+        "milestoneLabel": "芽かき予定",
+        "harvestId": "harvest"
+      }
+    },
+    "sources": [
+      {
+        "title": "タキイ種苗：ジャガイモ",
+        "url": "https://www.takii.co.jp/tsk/manual/potato.html"
+      }
+    ]
+  }
+}

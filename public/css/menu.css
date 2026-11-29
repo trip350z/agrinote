@@ -1,0 +1,85 @@
+/* 左メニュー（PCではデフォルト表示） */
+.left-pane {
+  width: 260px;
+  background: #14532d; /* モダンで落ち着いた深い緑 */
+  color: white;
+  padding: 24px 20px;
+  position: fixed;
+  top: 70px;      /* header の高さに合わせる */
+  bottom: 0;
+  left: 0;
+
+  display: flex;            /* ★ 最下部固定のため追加 */
+  flex-direction: column;   /* ★ 縦積み */
+
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1); /* より滑らかなアニメーション */
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+/* 非表示状態（PC） */
+.left-pane.hidden {
+  transform: translateX(-300px);
+}
+
+/* メニュー項目（緑のボタン） */
+.menu-item {
+  padding: 14px 16px;
+  margin-bottom: 8px;
+  background: #166534;
+  border-radius: 8px; /* 少し丸みを強く */
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+.menu-item:hover {
+  background: #15803d;
+  transform: translateX(4px); /* ホバー時に少し右へ動く */
+}
+
+/* ★ 歯車アイコン（ユーザー管理） */
+.menu-settings {
+  margin-top: auto;        /* ★ 最下部に固定 */
+  padding: 16px 20px;
+  font-size: 24px;
+  text-align: right;       /* ★ 右端に寄せる */
+  cursor: pointer;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+.menu-settings:hover {
+  opacity: 1.0;
+}
+
+/* スマホ用オーバーレイ */
+.menu-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(2px); /* 背景をわずかにぼかしてモダンに */
+  z-index: 900;
+}
+
+/* スマホでは左メニューを隠す */
+@media (max-width: 768px) {
+  /* 初期状態は隠す */
+  .left-pane {
+    transform: translateX(-300px);
+    top: 0;   /* スマホでは header と重ねる */
+  }
+
+  /* show のときだけ表示 */
+  .left-pane.show {
+    transform: translateX(0);
+  }
+
+  /* オーバーレイ表示 */
+  .menu-overlay.show {
+    display: block;
+  }
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#287257">
+<title>AgriNote - 作業日誌</title>
+
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+
+
+<link rel="stylesheet" href="css/menu.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/menu.js"></script>
+
+<link rel="stylesheet" href="css/modern.css?v=3">
+</head>
+<body class="menu-toggle">
+
+<!-- ★ ヘッダー -->
+<div class="header">
+  <div class="header-left">
+    <span class="header-title">作業日誌</span>
+  </div>
+
+  <div class="header-date">2026年09月21日</div>
+
+  <div class="header-user">デザインプレビュー / サンプルデータ 
+    
+  </div>
+</div>
+
+<div class="main">
+
+  <!-- ★ 左ペイン -->
+  <aside class="left-pane" id="app-navigation" aria-label="メインナビゲーション">
+  <a class="brand" href="index.php"><span class="brand-mark">a↗</span><span>AgriNote<small>農業の記録を、もっと身近に。</small></span></a>
+  <div class="nav-caption">ワークスペース</div>
+  <nav><a class="menu-item active" href="index.php"><span class="nav-icon">⌂</span>ホーム</a><a class="menu-item " href="work_log.php"><span class="nav-icon">▤</span>作業日報</a><a class="menu-item " href="crop_plan.php"><span class="nav-icon">♧</span>作付け管理</a><a class="menu-item " href="master.php?m=field"><span class="nav-icon">▦</span>マスタ保守</a><a class="menu-item " href="user_manage.php"><span class="nav-icon">⚙</span>ユーザー管理</a></nav>
+  
+  <div class="nav-bottom"><div class="nav-note">日々の記録が、<br>明日の実りにつながる。</div><a class="menu-item" href="logout.php"><span class="nav-icon" aria-hidden="true">↪</span>ログアウト</a><small>AGRINOTE / 164 SYSTEMS</small></div>
+</aside>
+<div class="menu-overlay" onclick="closeMenu()"></div>
+
+
+
+  <!-- ★ 中央ペイン -->
+  <div class="center-pane">
+
+    <div class="page-heading">
+      <div><div class="eyebrow">FARM WORKSPACE</div><h1>畑のいまを、ひと目で。</h1><p>日々の作業を記録して、次の実りにつなげましょう。</p></div>
+      <a class="btn-primary" href="work_log.php">＋ 作業を記録する</a>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card"><div class="stat-label">表示月の作業記録</div><div class="stat-value">3<small>件</small></div><div class="stat-foot">2026年9月 の記録</div></div>
+      <div class="stat-card"><div class="stat-label">今日の作業記録</div><div class="stat-value">2<small>件</small></div><div class="stat-foot">09月21日 の記録</div></div>
+      <div class="stat-card"><div class="stat-label">表示月に作業した作付け</div><div class="stat-value">3<small>件</small></div><div class="stat-foot">作業記録のある作付け計画</div></div>
+    </div>
+
+    <div class="modern-card">
+      <div class="section-heading">
+        <div><h2>2026年9月 の作業</h2><p class="section-hint">日付を選択すると、作業の詳細を確認できます</p></div>
+        <nav class="month-navigation" aria-label="表示月の切り替え">
+          <a class="btn-secondary" href="?month=" aria-label="前月を表示">‹ 前月</a>
+          <a class="btn-secondary" href="index.php">今月</a>
+          <a class="btn-secondary" href="?month=" aria-label="翌月を表示">翌月 ›</a>
+        </nav>
+      </div>
+      <table class="monthly-calendar calendar-table"><thead><tr><th scope="col">日</th><th scope="col">月</th><th scope="col">火</th><th scope="col">水</th><th scope="col">木</th><th scope="col">金</th><th scope="col">土</th></tr></thead><tbody><tr><td class="outside-month"><span class="calendar-day">8/30</span></td><td class="outside-month"><span class="calendar-day">8/31</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">1</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">2</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">3</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">4</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">5</span><span class="empty-day">記録なし</span></td></tr><tr><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">6</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">7</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">8</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">9</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">10</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">11</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">12</span><span class="empty-day">記録なし</span></td></tr><tr><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">13</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">14</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">15</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">16</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">17</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">18</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">19</span><span class="empty-day">記録なし</span></td></tr><tr><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">20</span><span class="empty-day">記録なし</span></td><td class="log-cell is-today" onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">21</span><div class="report-item"><b>北の畑・秋冬にんじん</b><br>播種・管理作業</div><span class="more-reports">他 1件</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">22</span><div class="report-item"><b>ハウス・ミニトマト</b><br>収穫</div></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">23</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">24</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">25</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">26</span><span class="empty-day">記録なし</span></td></tr><tr><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">27</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">28</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">29</span><span class="empty-day">記録なし</span></td><td class="log-cell " onclick="document.getElementById('preview-dialog').showModal()"><span class="calendar-day">30</span><span class="empty-day">記録なし</span></td><td class="outside-month"><span class="calendar-day">10/1</span></td><td class="outside-month"><span class="calendar-day">10/2</span></td><td class="outside-month"><span class="calendar-day">10/3</span></td></tr></tbody></table>
+      <div class="calendar-key">作業記録 <span style="float:right">日曜はじまり</span></div>
+    </div>
+
+    <div class="dashboard-bottom" style="grid-template-columns: minmax(0, 1fr)">
+      <section class="modern-card"><h2>次の作業をはじめる</h2><div class="quick-links"><a class="quick-link" href="work_log.php"><span>作業を記録する<small>播種・施肥・収穫など、日々の作業を残す</small></span><span aria-hidden="true">↗</span></a><a class="quick-link" href="crop_plan.php"><span>作付けを管理する<small>圃場ごとの品目・品種・栽培状況を確認</small></span><span aria-hidden="true">↗</span></a></div></section>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- ★ 詳細表示モーダル -->
+<div id="detail-modal-overlay" class="modal-overlay">
+  <div class="modal">
+    <h2>詳細表示</h2>
+
+    <div id="detail-modal-content"></div>
+
+    <button class="btn-secondary" onclick="closeDetailModal()">閉じる</button>
+  </div>
+</div>
+
+<style>
+.footer.app-footer { display:flex; justify-content:flex-end; align-items:center; flex-shrink:0; padding:16px 24px; background:transparent; }
+.app-footer-logo { display:block; width:72px; height:auto; max-width:100%; }
+body:not(.menu-fixed):not(.menu-toggle) .footer.app-footer { margin-left:0; }
+@media print { .app-footer { display:none !important; } }
+</style>
+<footer id="logo-preview" class="footer app-footer">
+  <img class="app-footer-logo" src="icons/164_SYSTEMS.svg" alt="164 SYSTEMS" width="72" height="43">
+</footer>
+
+
+
+
+<dialog id="preview-dialog" style="border:1px solid #e5e9e3;border-radius:14px;padding:30px;max-width:90%"><h2>デザインプレビュー</h2><p>表示している記録はサンプルです。<br>登録・編集はPHPとデータベースを接続した環境で利用できます。</p><button class="btn-primary" onclick="this.closest('dialog').close()">閉じる</button></dialog><script>document.querySelectorAll('a[href]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById('preview-dialog').showModal()}));</script></body>
+</html>

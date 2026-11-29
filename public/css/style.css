@@ -1,0 +1,377 @@
+/* 全体レイアウト */
+body {
+    margin: 0;
+    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+    background: #f8fafc;
+    color: #333333;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* ヘッダー（タイトル行） */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #16a34a;
+    color: white;
+    padding: 0 24px;
+    height: 70px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    transition: margin-left 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 左側（☰＋タイトル） */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* タイトル */
+.header-title {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+}
+
+/* 日付 */
+.header-date {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* ハンバーガー（背景なし） */
+.menu-toggle-btn {
+    font-size: 24px;
+    cursor: pointer;
+    color: white;
+    padding: 8px;
+    background: none;
+    border: none;
+    border-radius: 8px;
+    line-height: 1;
+    transition: background 0.2s ease;
+}
+.menu-toggle-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* メニュー開いたとき：ヘッダー全体を右へ移動 */
+.header.shifted {
+    margin-left: 0px;
+}
+
+/* メイン領域 */
+.main {
+    flex: 1;
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* 中央ペイン */
+.center-pane {
+    flex: 1;
+    padding: 24px;
+    margin-left: 0;
+    transition: margin-left 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow-y: auto;
+}
+
+/* メニュー開いたとき中央ペインを右へ */
+.center-pane.shifted {
+    margin-left: 300px;
+}
+
+/* =========================================
+   画面ごとのメニュー状態制御
+========================================= */
+/* ★ メニュー固定画面（作付け登録・マスタ） */
+body.menu-fixed .center-pane {
+    margin-left: 300px !important;
+}
+
+/* ★ メニューを隠す画面（メイン画面） */
+body.menu-toggle .center-pane {
+    margin-left: 0 !important;
+}
+
+/* ★ index.php でメニューを開いたときだけ右へスライド */
+body.menu-toggle .center-pane.shifted {
+    margin-left: 300px !important;
+}
+/* ========================================= */
+
+/* カードデザイン */
+.modern-card {
+    background: white;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f1f5f9;
+    margin-bottom: 24px;
+}
+
+/* テーブル */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+}
+th, td {
+    border-bottom: 1px solid #e2e8f0;
+    padding: 12px 16px;
+    font-size: 15px;
+}
+th {
+    background: #f8fafc;
+    color: #64748b;
+    font-weight: bold;
+}
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* カレンダーセル */
+.log-cell {
+    height: 80px;
+    cursor: pointer;
+    background: white;
+    transition: background 0.2s;
+}
+.log-cell:hover {
+    background: #f0fdf4;
+}
+
+/* モーダルオーバーレイ */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(2px);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+/* モーダル本体（画像の角丸デザイン） */
+.modal {
+    background: white;
+    padding: 32px;
+    width: 440px;
+    max-height: 85vh;
+    overflow-y: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* モーダルタイトル */
+.modal h2 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 24px;
+    color: #1e293b;
+}
+
+/* =========================================
+   モーダル入力欄（.form-row を1行表示化）
+========================================= */
+.modal .form-row {
+    display: flex !important;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+/* 項目名（ラベル） */
+.modal .form-row label {
+    width: 70px;
+    flex-shrink: 0;
+    font-size: 16px;
+    font-weight: bold;
+    color: #1e293b;
+}
+
+/* 入力欄（select, input全般, textarea） */
+.modal .form-row select,
+.modal .form-row input,
+.modal .form-row textarea {
+    flex: 1;
+    width: 100%;
+    height: 44px;
+    box-sizing: border-box;
+    border: 1.5px solid #334155;
+    border-radius: 14px;
+    padding: 0 16px;
+    font-size: 16px;
+    background: #ffffff;
+    transition: all 0.2s ease;
+}
+
+/* フォーカス時の強調（input全般に拡張） */
+.modal .form-row select:focus,
+.modal .form-row input:focus,
+.modal .form-row textarea:focus {
+    outline: none;
+    border-color: #16a34a;
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
+}
+
+/* モーダル内のボタン配置 */
+.modal form button {
+    margin-top: 16px;
+    margin-right: 8px;
+}
+
+/* ボタン共通 */
+.btn-primary, .btn-secondary, .btn-danger {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.2s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+.btn-primary { background: #16a34a; color: white; }
+.btn-primary:hover { background: #15803d; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); }
+
+.btn-secondary { background: #64748b; color: white; }
+.btn-secondary:hover { background: #475569; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); }
+
+.btn-danger { background: #ef4444; color: white; }
+.btn-danger:hover { background: #dc2626; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); }
+
+/* フッター */
+.footer {
+    background: #16a34a;
+    color: white;
+    padding: 12px;
+    text-align: right;
+    font-size: 14px;
+    letter-spacing: 0.05em;
+}
+
+/* 絞り込みセレクトボックス */
+.filter-select {
+    width: 240px;
+    height: 44px;
+    box-sizing: border-box;
+    border: 1.5px solid #334155;
+    border-radius: 14px;
+    padding: 0 16px;
+    font-size: 16px;
+    background: #ffffff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.filter-select:focus {
+    outline: none;
+    border-color: #16a34a;
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
+}
+
+/* =========================================
+   作業区分チェックボックス（横並び）
+========================================= */
+.checkbox-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 4px 0;
+}
+
+/* チェックボックスの input を通常サイズに戻す */
+.checkbox-grid input[type="checkbox"] {
+    width: 18px !important;
+    height: 18px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* ラベルの見た目調整 */
+.checkbox-grid label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 15px;
+    white-space: nowrap;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* form-row の input 高さ 44px をチェックボックスには適用しない */
+.modal .form-row .checkbox-grid {
+    height: auto !important;
+}
+
+/* =========================================
+   作業日報専用：チェックボックス横並び
+========================================= */
+body.menu-fixed .checkbox-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 4px 0;
+}
+
+body.menu-fixed .checkbox-grid label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+    margin: 0;
+    padding: 0;
+}
+
+body.menu-fixed .checkbox-grid input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================================
+   作業日報専用：チェックボックスを右へ揃える
+========================================= */
+body.menu-fixed .checkbox-grid {
+    margin-left: 0px;   /* ← label と同じ幅だけ右へずらす */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* =========================================
+   作業日報専用：作業内容詳細の高さ拡張
+========================================= */
+body.menu-fixed .modal .form-row textarea {
+    height: 120px;      /* ← 好きな高さに変更可能 */
+    padding-top: 8px;
+    padding-bottom: 8px;
+    resize: vertical;   /* ← ユーザーがさらに伸ばせる */
+}
+
+/* 作業区分タイトルをチェックボックスと同じ行に揃える */
+.checkbox-grid .checkbox-title {
+    font-weight: bold;
+    margin-right: 16px;
+    white-space: nowrap;
+}
+
+.wide-modal {
+    width: 950px;      /* ★ ここを広げるだけでOK */
+    max-width: 95%;
+}

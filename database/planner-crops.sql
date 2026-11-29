@@ -1,0 +1,7 @@
+-- Apply before importing planner-seed.json with tools/import-planner-catalog.php.
+CREATE TABLE VP_CROPS (
+    CROP_KEY VARCHAR(16) CHARACTER SET ASCII NOT NULL PRIMARY KEY,
+    SORT_ORDER INTEGER NOT NULL,
+    JSON_DATA BLOB SUB_TYPE TEXT CHARACTER SET UTF8 NOT NULL
+);
+COMMIT;

@@ -1,0 +1,23 @@
+const fs=require('fs');
+let s=fs.readFileSync('public/index.php','utf8');
+s=s.slice(s.indexOf('<!DOCTYPE html>'));
+let nav=fs.readFileSync('public/includes/navigation.php','utf8');
+nav=nav.slice(nav.indexOf('<aside'));
+nav=nav.replace(/<nav>[\s\S]*?<\/nav>/,`<nav>${[['index.php','ホーム','⌂'],['work_log.php','作業日報','▤'],['crop_plan.php','作付け管理','♧'],['master.php?m=field','マスタ保守','▦'],['user_manage.php','ユーザー管理','⚙']].map(([h,t,i],n)=>`<a class="menu-item ${n===0?'active':''}" href="${h}"><span class="nav-icon">${i}</span>${t}</a>`).join('')}</nav>`);
+nav=nav.replace(/<\?php if \(\$navPage[\s\S]*?<\?php endif; \?>/,'');
+s=s.replace("<?php require __DIR__ . '/includes/navigation.php'; ?>",nav);
+const cells=Array.from({length:35},(_,i)=>{
+ const day=i-1;
+ if(day<1||day>30)return '<td class="outside-month"><span class="calendar-day">'+(day<1?'8/'+(31+day):'10/'+(day-30))+'</span></td>';
+ const report=day===21?'<div class="report-item"><b>北の畑・秋冬にんじん</b><br>播種・管理作業</div><span class="more-reports">他 1件</span>':day===22?'<div class="report-item"><b>ハウス・ミニトマト</b><br>収穫</div>':'<span class="empty-day">記録なし</span>';
+ return '<td class="log-cell '+(day===21?'is-today':'')+'" onclick="document.getElementById(\'preview-dialog\').showModal()"><span class="calendar-day">'+day+'</span>'+report+'</td>';
+});
+s=s.replace(/<table[^>]*>[\s\S]*?<\/table>/,'<table class="monthly-calendar calendar-table"><thead><tr>'+['日','月','火','水','木','金','土'].map(d=>'<th scope="col">'+d+'</th>').join('')+'</tr></thead><tbody>'+Array.from({length:5},(_,i)=>'<tr>'+cells.slice(i*7,i*7+7).join('')+'</tr>').join('')+'</tbody></table>');
+s=s.replaceAll("<?= $monthStart->format('Y年n月') ?>",'2026年9月');
+s=s.replace('<?= count($monthLogs) ?>','3').replace("<?= $todayCount ?>",'2').replace("<?= count(array_unique(array_column($monthLogs, 'PLAN_ID'))) ?>",'3');
+s=s.replace('<?= $todayStr ?>','2026年09月21日').replace("<?= $today->format('m月d日') ?>",'09月21日').replace("<?= $weekDates[0]->format('Y.m.d') ?>",'2026.09.20').replace("<?= $weekDates[6]->format('m.d') ?>",'09.26');
+s=s.replace(/<\?[\s\S]*?\?>/g,'');
+s=s.replace(/<script>[\s\S]*?<\/script>/g,'');
+s=s.replace('<div class="header-user">','<div class="header-user">デザインプレビュー / サンプルデータ ').replace('ログイン中：','');
+s=s.replace('</body>',`<dialog id="preview-dialog" style="border:1px solid #e5e9e3;border-radius:14px;padding:30px;max-width:90%"><h2>デザインプレビュー</h2><p>表示している記録はサンプルです。<br>登録・編集はPHPとデータベースを接続した環境で利用できます。</p><button class="btn-primary" onclick="this.closest('dialog').close()">閉じる</button></dialog><script>document.querySelectorAll('a[href]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById('preview-dialog').showModal()}));</script></body>`);
+fs.writeFileSync('public/design-preview.html',s);
