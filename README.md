@@ -68,3 +68,7 @@ php tools/test-pesticide-master.php
 本番環境および検証専用DBでの確認範囲は各ドキュメントに記載しています。ブラウザー描画・実操作を未確認の項目もあります。
 
 PDF出力には [html2pdf.js](https://ekoopmans.github.io/html2pdf.js/) 0.10.1（MIT）を使用しています。
+
+## ライセンス
+
+本プロジェクトは [MIT License](LICENSE) で公開しています。同梱する第三者のライブラリには、それぞれのライセンスが適用されます。
